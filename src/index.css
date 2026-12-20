@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #0a0b0e;
+  --color-obsidian-deep: #0f0d14;
+  --color-panel: #131118;
+  --color-line: #262233;
+  --color-ink: #e9e6f2;
+  --color-ink-muted: #a49ec2;
+  --color-vts-orange: #ff7a1a;
+  --color-vts-gold: #f0b429;
+  --color-vts-purple: #8b5cf6;
+  --color-vts-cyan: #37c8e0;
+
+  --font-display: "Cinzel", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --ob: #0a0b0e;
+  --ob2: #0f0d14;
+  --pan: #131118;
+  --lin: #262233;
+  --tx: #e9e6f2;
+  --tx2: #a49ec2;
+  --na: #ff7a1a;
+  --or: #f0b429;
+  --mo: #8b5cf6;
+  --cy: #37c8e0;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #0a0b0e;
+  color: #e9e6f2;
+  font-family: var(--font-sans);
+  overflow: hidden;
+}
+
+/* Custom hairline range sliders (solid surfaces, zero backdrop blur over WebGL) */
+input[type="range"].katedral-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].katedral-slider::-webkit-slider-runnable-track {
+  height: 3px;
+  border-radius: 9999px;
+  background: #262233;
+}
+
+input[type="range"].katedral-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 13px;
+  height: 13px;
+  margin-top: -5px;
+  border-radius: 9999px;
+  background: #f0b429;
+  border: 2px solid #0a0b0e;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].katedral-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+}
+
+input[type="range"].katedral-slider::-moz-range-track {
+  height: 3px;
+  border-radius: 9999px;
+  background: #262233;
+}
+
+input[type="range"].katedral-slider::-moz-range-thumb {
+  width: 13px;
+  height: 13px;
+  border-radius: 9999px;
+  background: #f0b429;
+  border: 2px solid #0a0b0e;
+}
+
+/* Clean custom scrollbars for drawers */
+.katedral-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.katedral-scroll::-webkit-scrollbar-track {
+  background: #0f0d14;
+}
+
+.katedral-scroll::-webkit-scrollbar-thumb {
+  background: #262233;
+  border-radius: 9999px;
+}
+
+.katedral-scroll::-webkit-scrollbar-thumb:hover {
+  background: #3a344f;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

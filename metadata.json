@@ -1,0 +1,6 @@
+{
+  "name": "KATEDRAL — The Sealed World",
+  "description": "Producción 001 de VERBUM Tech Solution (VTS): experiencia 3D cinematográfica de 60 segundos, escenario interactivo y base arquitectónica de exploración para DROP QUEST.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
